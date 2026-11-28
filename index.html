@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DV</title>
+</head>
+<body>
+    <link rel="stylesheet" href="style.css">
+    <div class="app">
+        <h1 class="caption">Electronic Diversity Visa Program</h1>
+        <div class="container1">
+            <div class="clstop">
+                <p class="Pwel">Welcome</p>
+            </div>
+            <div class="descrip">
+                <p>
+                    Our State Department Web site for the 2025 Diversity Visa Program (DV-2025) is 
+                    now open. The entry submission period for DV-2025 is from 12:00PM EDT (GMT -4)
+                    on October 5, 2022 to 12:00PM . The entry form will only be available fo submission during this period and this period only.
+                    Entries will NOT be <span>through the U.S.Postal Service.</span>
+                </p>
+                <br>
+                <h3>After Reading the instructions, click the "Begin Entry" byttib bekwi to enter the DV Program</h3>
+            </div>
+        </div>
+        <hr>
+
+
+
+        <div class="container1">
+            <div class="clstop">
+                <p class="top">1. Name</p>
+            </div>
+            <div class="descrip">
+                <label for="" class="labelName1" >Last/Family Name</label>
+                <label for="" class="labelName2">First Name</label>
+                <label for="" class="labelName3">Middle Name</label>
+                <br>
+                <input type="text"  class="inputName"id="LastName" required>
+                <input type="text"  class="inputName" id="FirstName"required>
+                <input type="text"  class="inputName" id="MiddleName"required>
+                <br>
+                <input type="checkbox" name="" id="checkFirstName" class="checkFirstName" onclick="checkFirstName();">
+                <label for="" class="checklable">No First Name</label>
+                <input type="checkbox" name="" id="checkMiddleName" class="checkLastName" onclick="checkMiddleName()"required>
+                <label for="" class="checklable">No Middle Name</label>
+            </div>
+        </div>
+        <br>
+        <hr>
+
+
+
+
+        <div class="container1">
+            <div class="clstop">
+                <p class="top">2. Gender</p>
+            </div>
+            <div class="descrip">
+               <input type="radio" class="clsRadio"id="Gender" name="Gender" value="Male">
+               <label for="">Male</label>
+               <img src=".//man1111.png" alt="">
+               <input type="radio" class="clsRadio"id="Gender" name="Gender" value="Famel">
+               <label for="">Famel</label>
+               <img src=".//woman1111111.png" alt="">
+            </div>
+        </div>
+        <br>
+        <hr>
+
+
+
+
+        <div class="container1">
+            <div class="clstop">
+                <p class="top">3. Birth Date</p>
+            </div>
+            <div class="descrip">
+              <input type="date" class="date" id="Date">
+            </div>
+        </div>
+        <br>
+        <hr>
+
+
+
+
+        <div class="container1">
+            <div class="clstop">
+                <p class="top">4. City Where You Were Born</p>
+            </div>
+            <div class="descrip">
+                <pre class="pre">Enter Birth City Only Don't Enter District/Country/Province/State.
+Birth City
+                </pre>
+                <input type="text" class="City" id="City">
+                <br>
+                <input type="checkbox" class="check" id="checkCity" onclick="checkCity();">
+                <label for="" >Birth City Unknown</label>
+            </div>
+        </div>
+        <br>
+        <hr>
+
+
+
+
+            <div class="container1">
+            <div class="clstop">
+                <p class="top">5. Country Where You Were Born</p>
+            </div>
+            <div class="descrip">
+                <br>
+                <Pre class="pre">Choose Country Birth</Pre>
+                <select  name="" id="Country" class="list">
+                
+                    <option value="United States">United States</option>
+                    <option value="United Kingdom">United Kingdom</option>
+                    <option value="Canada">Canada</option>
+                    <option value="Australia">Australia</option>
+                    <option value="Germany">Germany</option>
+                    <option value="France">France</option>
+                    <option value="Italy">Italy</option>
+                    <option value="Spain">"Spain</option>
+                    <option value="Japan">Japan</option>
+                    <option value="China">China</option>
+                    <option value="India">India</option>
+                    <option value="Brazil">Brazil</option>
+                    <option value="Russia">Russia</option>
+                    <option value="Yemen">Yemen</option>
+                </select> 
+                <br>
+                <input type="checkbox" class="check" id="checkCountry" onclick=" checkCountry()">
+                <label for="" >Birth Country Unknown</label>
+            </div>
+        </div>
+        <br>
+        <hr>
+
+
+
+
+        <div class="container1">
+            <div class="clstop">
+                <p class="top">6. Country of Eligibility for the DV Program </p>
+            </div>
+            <div class="descrip">
+                <p>Your country of eligibility will normally be the same as your country of birth. Your country of eligibility is NOT related
+                    to where you live. If you were born in a country that is not eligible for the DV program, go to  <a href="www.google.com">Explanation of Country of Eligiblitity </a>
+                    to see if there is another option available in your case.
+                    <span>Are you claiming eligibility based on the country where you were born?</span>
+                    <br>
+                    <input type="radio" name="1">
+                    <label for="">Yes</label> 
+                    <input type="radio" name="1">
+                    <label for="">No</label>
+                    <br><br>
+                    <SPan>If not, you must enter the country from  which you are claiming eligiblitiy.</SPan>
+                    <select  name="" id="Countryeli2" class="list2" >
+                        <option value="United States">United States</option>
+                        <option value="United Kingdom">United Kingdom</option>
+                        <option value="Canada">Canada</option>
+                        <option value="Australia">Australia</option>
+                        <option value="Germany">Germany</option>
+                        <option value="France">France</option>
+                        <option value="Italy">Italy</option>
+                        <option value="Spain">"Spain</option>
+                        <option value="Japan">Japan</option>
+                        <option value="China">China</option>
+                        <option value="India">India</option>
+                        <option value="Brazil">Brazil</option>
+                        <option value="Russia">Russia</option>
+                        <option value="Yemen">Yemen</option>
+                    </select> 
+            </div>
+        </div>
+        <br>
+        <hr>
+
+
+
+
+        <div class="container1">
+            <div class="clstop">
+                <p class="top">7. Entrant Photograph</p>
+            </div>
+            <div class="descrip">
+                <p>Photographs must be submitted at the time of eDV entry. Photographs that do not comply with all specifications, including but not limited to
+                    recency of the photos (must be taken in the last six months), composition of the photos, and unacceptable backgrounds are grounds for
+                    disqualification of the entire entry. Any manipulation of photographs that alters the facial characteristics is grounds for disqualification of the
+                    entire entry. See examples on the <a href="www.google.com">Photo Examples</a> page.</p><br>
+                    <p>Please refer to the Instructions for the 2024 Diversity Immigrant Visa program (DV-2024) for technical specifications and compositional
+                        specifications for the digital image.</p>
+                        <br>
+                        <p>You will use one of the following methods to enter the image into eDV:</p>
+                        <ul>
+                            <li>Take a new digital image.</li>
+                            <li>Use a digital scanner to scan a recent photograph.</li>
+                            
+                        </ul>
+                        <br>
+                        <p><a href="./6.jpg" >Link to Photo Instructions/Photo Examples page</a></p>
+                        
+                        <br>
+                        <p>Clicking the 'Choose New Photo' button will allow you to look for and choose the file which is storing the photograph. Once chosen, the file
+                            name and the photo will display. If the photo is not correct, please click on the 'Choose New Photo' button to choose a new file.</p>
+                            <input type="text" class="photosrc" id="txtFile">
+                            <input type="file" id="imageFile">
+            </div>
+        </div>
+        <br>
+        <hr>
+
+
+
+
+        <div class="container1">
+            <div class="clstop">
+                <p class="top">8. Mailing Address</p>
+            </div>
+            <div class="descrip">
+                <label for="" class="addresslable8">a. In Care Of (Optional)</label><br>
+                <input type="text" class="addresstxt8">
+                <br>
+                <label for="" class="addresslable8" >b. Address Line 1</label><br>
+                <input type="text" class="addresstxt8" id="Address">
+                <br>
+                <label for="" class="addresslable8">c. Address Line 2 (optional)</label><br>
+                <input type="text" class="addresstxt8">
+                <br>
+                <label for="" class="addresslable8">d. City/Town</label><br>
+                <input type="text" class="addresstxt8">
+                <br>
+                <label for="" class="addresslable8">e. District/County/Province/State</label><br>
+                <input type="text" class="addresstxt8">
+                <br>
+                <label for="" class="addresslable8">f. Postal Code/Zip Code</label><br>
+                <input type="text" class="addresstxt8" id="txtZip">
+                <br>
+                <input type="checkbox" style="margin-left: 50px;" id="checkZip" onclick="checkZip();">
+                <label for="">No Postal Code/Zip Code</label>
+                <br>
+                <select  name="" id="" class="addresstxt8">
+                
+                    <option value="United States">United States</option>
+                    <option value="United Kingdom">United Kingdom</option>
+                    <option value="Canada">Canada</option>
+                    <option value="Australia">Australia</option>
+                    <option value="Germany">Germany</option>
+                    <option value="France">France</option>
+                    <option value="Italy">Italy</option>
+                    <option value="Spain">"Spain</option>
+                    <option value="Japan">Japan</option>
+                    <option value="China">China</option>
+                    <option value="India">India</option>
+                    <option value="Brazil">Brazil</option>
+                    <option value="Russia">Russia</option>
+                    <option value="Yemen">Yemen</option>
+                </select> 
+                
+            </div>
+        </div>
+        <br>
+        <hr>
+
+
+
+
+        <div class="container1">
+            <div class="clstop">
+                <p class="top">9. Country Where You Live Today</p>
+            </div>
+            <div class="descrip">
+                <select  name="" id="live" class="addresstxt8">
+                
+                    <option value="United States">United States</option>
+                    <option value="United Kingdom">United Kingdom</option>
+                    <option value="Canada">Canada</option>
+                    <option value="Australia">Australia</option>
+                    <option value="Germany">Germany</option>
+                    <option value="France">France</option>
+                    <option value="Italy">Italy</option>
+                    <option value="Spain">"Spain</option>
+                    <option value="Japan">Japan</option>
+                    <option value="China">China</option>
+                    <option value="India">India</option>
+                    <option value="Brazil">Brazil</option>
+                    <option value="Russia">Russia</option>
+                    <option value="Yemen">Yemen</option>
+                </select> 
+            </div>
+        </div>
+        <br><hr>
+
+
+
+
+        <div class="container1">
+            <div class="clstop">
+                <p class="top">10. Phone Number</p>
+            </div>
+            <div class="descrip">
+                <input type="text" class="City" id="Phone" placeholder="Phone Number">
+                <br>
+            </div>
+        </div>
+        <br><hr>
+
+
+
+
+        <div class="container1">
+            <div class="clstop">
+                <p class="top">11. Email Address </p>
+            </div>
+            <div class="descrip">
+                <label for="" class="addresslable8">a. Email Address ( <small>e.g.johndoe@example.com</small>)</label><br>
+                <input type="text" id="Email" class="addresstxt8">
+                <br>
+                <label for="" class="addresslable8">b. Confirm Email Address</label><br>
+                <input type="text" class="addresstxt8" id="email1">
+                <br>
+            </div>
+        </div>
+        <br> <hr>
+
+
+
+
+        <div class="container1">
+            <div class="clstop">
+                <p class="top">12. What is the highest level of education you have achieved, as of today? </p>
+            </div>
+            <div class="descrip">
+            <input type="radio" name="option" id="study" class="radio12" value="Primary School only">
+            <label for="">Primary School only</label>
+            <br>
+            <input type="radio" name="option" id="study"  class="radio12" value="High School, no degree">
+            <label for="">High School, no degree</label>
+            <br>
+            <input type="radio" name="option" id="study"  class="radio12" value="High School degree">
+            <label for="">High School degree</label>
+            <br>
+            <input type="radio" name="option" id="study"  class="radio12" value="Vocational School">
+            <label for="">Vocational School</label>
+            <br>
+            <input type="radio" name="option" id="study"  class="radio12" value="Some University Courses">
+            <label for="">Some University Courses</label>
+            <br>
+            <input type="radio" name="option"  id="study" class="radio12" value="University Degree">
+            <label for="">University Degree</label>
+            <br>
+            <input type="radio" name="option" id="study"  class="radio12" value="Some Graduate Level Courses">
+            <label for="">Some Graduate Level Courses</label>
+            <br>
+            <input type="radio" name="option"  id="study" class="radio12" value="Master's Degree">
+            <label for="">Master's Degree </label>
+            <br>
+            <input type="radio" name="option" id="study"  class="radio12" value="Some Doctorate Level Courses">
+            <label for="">Some Doctorate Level Courses</label>
+            <br>
+            <input type="radio" name="option"  id="study" class="radio12" value="Doctorate Degree">
+            <label for="">Doctorate Degree</label>
+            <br>
+            </div>
+        </div>
+        <br> <hr>
+
+
+
+
+        <div class="container1">
+            <div class="clstop">
+                <p class="top">13. What is your current narital status? </p>
+            </div>
+            <div class="descrip">
+                <select name="" id="State" class="list13" onclick="selectState()">
+                <option value="Single">Single</option>
+                <option value="Married">Married</option>
+                </select>
+                <br>
+                <div class="divfamily" >
+                <div class="wife" id="Wife">
+                <h3 class="FamilyInfo">INFORMATHION OF THE WIFE </h3>
+                
+                <input type="text" name="" id="firstwife" class="wifeinput" placeholder="First Name">
+                <br>
+                
+                <input type="text" name="" id="lastwife" class="wifeinput" placeholder="Last Name">
+                <br>
+                
+                <input type="number" name="" id="age" class="wifeinput" placeholder="Age" max="100" min="18">
+                <br>
+                <label for="" class="Question">Do You Have Childern?</label>
+                <br>
+                <input type="radio" name="coco" class="YesOrNo" id="yes" onclick="showChildern()">
+                <label for="">Yes</label>
+                <br>
+                <input type="radio" name="coco" class="YesOrNo" id="no" onclick="hideChildern()">
+                <label for="">No</label>
+                </div>
+
+
+
+                <div class="child" id="child">
+                    <h3 class="FamilyInfo1">INFORMATHION OF THE CHILDERN </h3>
+                    <label for="">How Many Childern You Have?   </label>
+                    <select name="" id="selectChildern" onclick="selectChildern()">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="More Than">More Than</option>
+                    </select>
+                    <br>
+                    <input type="text" placeholder="First Child Name" class="Childern" id="Child1" style="display: none;">
+                    <br>
+                    <input type="text" placeholder="Second Child Name" class="Childern" id="Child2" style="display: none;">
+                    <br>
+                    <input type="text" placeholder="Third Child Name" class="Childern" id="Child3" style="display: none;">
+                </div>
+                </div>
+            
+            </div>
+        </div>
+        <br><hr>
+
+
+<input type="button" value="Submit" class="btnSubmit" onclick="coco ();">
+
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
